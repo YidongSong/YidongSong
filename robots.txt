@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yidongsong.github.io/YidongSong/sitemap.xml

@@ -1,545 +1,502 @@
-<!DOCTYPE HTML>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yidong Song – Nankai University</title>
+<meta name="description" content="Yidong Song, Ph.D., Specially Appointed Associate Researcher at the School of Statistics and Data Science, Nankai University. AI for Science, protein design, antibody design and bioinformatics.">
+<meta name="author" content="Yidong Song">
+<meta name="theme-color" content="#70195e">
+<meta name="format-detection" content="telephone=no">
+<link rel="canonical" href="https://yidongsong.github.io/YidongSong/">
+<link rel="icon" href="assets/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Yidong Song">
+<meta property="og:title" content="Yidong Song – Nankai University">
+<meta property="og:description" content="AI for Science, protein design, antibody design and bioinformatics at the School of Statistics and Data Science, Nankai University.">
+<meta property="og:url" content="https://yidongsong.github.io/YidongSong/">
+<meta property="og:image" content="https://yidongsong.github.io/YidongSong/assets/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Yidong Song – Nankai University">
+<meta name="twitter:description" content="AI for Science, protein design, antibody design and bioinformatics.">
+<meta name="twitter:image" content="https://yidongsong.github.io/YidongSong/assets/og-cover.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Yidong Song",
+  "alternateName": "宋益东",
+  "url": "https://yidongsong.github.io/YidongSong/",
+  "image": "https://yidongsong.github.io/YidongSong/assets/profile.jpg",
+  "jobTitle": "Specially Appointed Associate Researcher",
+  "worksFor": {
+    "@type": "CollegeOrUniversity",
+    "name": "Nankai University",
+    "url": "https://www.nankai.edu.cn/"
+  },
+  "affiliation": {
+    "@type": "Organization",
+    "name": "School of Statistics and Data Science, Nankai University"
+  },
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Sun Yat-sen University"
+  },
+  "email": "mailto:songyd@nankai.edu.cn",
+  "sameAs": [
+    "https://github.com/yidongsong",
+    "https://my.nankai.edu.cn/stat/syd2/list.htm"
+  ],
+  "knowsAbout": [
+    "Artificial intelligence for science",
+    "Protein structure and function prediction",
+    "Protein design",
+    "Antibody design",
+    "Bioinformatics"
+  ]
+}
+</script>
+<style>
+*{box-sizing:border-box}
+html{background:#f6f2f5;scroll-behavior:smooth}
+body.bio-site{margin:0;color:#333;background:#f6f2f5;font:16px/1.75 Georgia,"Times New Roman","Noto Serif CJK SC","Microsoft YaHei",serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+.bio-wrap{max-width:1020px;margin:30px auto;background:#fff;border:1px solid #e3d7e0;box-shadow:0 1px 3px #00000009}
+.bio-site a{color:#70195e;text-decoration:none}
+.bio-site a:hover{text-decoration:underline}
+.bio-site a:focus-visible{outline:2px solid #70195e;outline-offset:4px}
+.bio-header{padding:31px 43px 26px;position:relative}
+.bio-brand{font-family:Arial,"Microsoft YaHei",sans-serif;font-size:32px;line-height:1.25;font-weight:600;letter-spacing:-.6px;color:#70195e!important;display:inline-block}
+.bio-tag{font:15px/1.6 Arial,sans-serif;color:#777;margin:6px 0 0}
+.bio-nav{background:#70195e;padding:0 27px;display:flex;flex-wrap:wrap;align-items:center;gap:0;font:14px/1.4 Arial,"Microsoft YaHei",sans-serif}
+.bio-nav a{padding:14px 16px;color:#fff!important;display:block;transition:background .15s ease}
+.bio-nav a:hover,.bio-nav a[aria-current=page]{background:#4f1044;text-decoration:none}
+.bio-main{padding:29px 43px 40px;min-height:470px}
+.bio-page{max-width:100%}
+.bio-page[hidden]{display:none!important}
+.bio-page h1{font:400 28px/1.4 Arial,"Microsoft YaHei",sans-serif;margin:0 0 23px;padding-bottom:12px;border-bottom:1px solid #e6d7e3;color:#70195e}
+.bio-page h2{font:600 22px/1.4 Arial,"Microsoft YaHei",sans-serif;color:#70195e;margin:26px 0 12px}
+.bio-page h3{font:600 17px/1.5 Arial,"Microsoft YaHei",sans-serif;margin:18px 0 6px}
+.bio-page p{margin:0 0 15px}
+.bio-intro{display:flex;align-items:flex-start;gap:26px;margin:2px 0 22px}
+.bio-photo{width:156px;height:195px;flex:0 0 156px;background:#f0e6ee;position:relative;display:grid;place-items:center;color:#777;font:24px Arial,sans-serif;overflow:hidden;border:1px solid #e6d7e3}
+.bio-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.bio-photo img[hidden]{display:none}
+.bio-intro h2{font-size:29px;margin:0 0 6px;font-weight:600;color:#000}
+.bio-intro p{margin:0 0 8px}
+.bio-sub{color:#666;font:14px/1.65 Arial,"Microsoft YaHei",sans-serif}
+.bio-page ul,.bio-page ol{padding-left:26px;margin:8px 0 20px}
+.bio-page li{margin:0 0 7px}
+.bio-page li::marker{color:#70195e}
+.bio-links{display:flex;flex-wrap:wrap;gap:12px 20px;font:14px/1.5 Arial,"Microsoft YaHei",sans-serif;margin-top:22px}
+.bio-links a{border-bottom:1px solid #cdaac4;padding-bottom:2px}
+.bio-papers li{padding-bottom:8px;margin-bottom:10px}
+.bio-papers .meta{color:#666;font-size:14px}
+.bio-papers .venue{color:#70195e;font-style:normal;font-weight:600}
+.bio-selected{margin-top:4px}
+.bio-selected li{line-height:1.65}
+.bio-footer{border-top:1px solid #e6d7e3;color:#888;padding:18px 43px;font:12px/1.7 Arial,"Microsoft YaHei",sans-serif;display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px}
+.bio-footer a{color:#666}
+.bio-page hr{border:0;border-top:1px solid #e3d7e0;margin:26px 0}
+.bio-skip{position:absolute;left:-9999px}
+.bio-skip:focus{left:8px;top:8px;background:white;padding:8px;z-index:99}
+@media(max-width:720px){
+  .bio-wrap{margin:0;border:0;box-shadow:none}
+  .bio-header{padding:25px 20px 20px}
+  .bio-brand{font-size:26px}
+  .bio-nav{padding:0 7px}
+  .bio-nav a{padding:12px 11px}
+  .bio-main{padding:25px 20px 35px;min-height:0}
+  .bio-footer{padding:16px 20px}
+  .bio-intro{gap:15px}
+  .bio-photo{width:112px;height:142px;flex-basis:112px}
+  .bio-intro h2{font-size:23px}
+  .bio-page h1{font-size:25px}
+}
+@media(max-width:380px){.bio-intro{flex-direction:column}}
+.bio-header{position:relative}.bio-language{display:flex;gap:0;align-items:center;font:13px Arial,sans-serif;flex-shrink:0;margin-left:auto}.bio-nav .bio-language button{color:#fff;background:transparent;border:0;padding:8px 10px;cursor:pointer;font:inherit}.bio-nav .bio-language button[aria-pressed=true]{background:#4f1044;text-decoration:underline;text-underline-offset:3px}.bio-language button:focus-visible{outline:2px solid white;outline-offset:-3px}.bio-language span{color:#e8cfe2}.bio-site [hidden]{display:none!important}html[lang=zh-CN] body.bio-site{font-family:Arial,"Microsoft YaHei","Noto Sans CJK SC",sans-serif;line-height:1.85}@media(max-width:720px){.bio-language{margin-left:auto;padding-left:8px}.bio-nav .bio-language button{padding:12px 10px}}
+@media print{
+  html{background:#fff}
+  body.bio-site{font-size:11pt}
+  .bio-wrap{margin:0;border:0;box-shadow:none;max-width:none}
+  .bio-nav,.bio-language,.bio-skip{display:none!important}
+  .bio-page h1{margin-top:18px}
+  .bio-header{padding:0 0 10px}
+  .bio-main{padding:0}
+  .bio-footer{padding:10px 0}
+  .bio-site a{color:#000}
+}
+</style>
+</head>
+<body class="bio-site">
+<a class="bio-skip" href="#main">Skip to content</a>
+<div class="bio-wrap">
+<header class="bio-header">
+<a class="bio-brand" href="#home">Yidong Song</a>
+<p class="bio-tag">AI for Science · Bioinformatics</p>
+</header>
 
-    <title>Yidong Song</title>
+<nav aria-label="Main navigation" class="bio-nav">
+<a aria-current="page" data-page="home" href="#home">Home</a>
+<a data-page="publications" href="#publications">Publications</a>
+<a data-page="group" href="#group">Group</a>
+<a data-page="join" href="#join">Join Us</a>
+<a data-page="news" href="#news">News</a>
+<div aria-label="Website language" class="bio-language" role="group">
+<button aria-pressed="true" data-switch="en" lang="en" type="button">English</button>
+<span aria-hidden="true">|</span>
+<button aria-pressed="false" data-switch="zh" lang="zh-CN" type="button">中文</button>
+</div>
+</nav>
 
-    <meta name="author" content="Yidong Song">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="shortcut icon" href="images/favicon/favicon.ico" type="image/x-icon">
-    <link rel="stylesheet" type="text/css" href="stylesheet.css">
-    
-  </head>
+<main class="bio-main" id="main">
 
-  <body>
-    <table style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-      <tr style="padding:0px">
-        <td style="padding:0px">
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr style="padding:0px">
-              <td style="padding:2.5%;width:63%;vertical-align:middle">
-                <p class="name" style="text-align: center;">
-                  Yidong Song
-                </p>
-                <p>I am a PhD student at <a href="https://www.sysu.edu.cn/">Sun Yat-sen University</a>, focusing my research on AI4Science, particularly in the areas of protein structures and protein functions. I have published several high-quality papers in prestigious journals, including <a href="https://www.nature.com/ncomms/">Nature Communications</a>, <a href="https://academic.oup.com/bib">Briefings in Bioinformatics</a>, <a href="https://academic.oup.com/nar">Nucleic Acids Research</a>, and <a href="https://www.european-radiology.org/">European Radiology</a>. In 2023, I had the honor of having my work featured as the <b>cover article</b> in the Synthetic Biology Journal. Additionally, I serve as a <b>reviewer</b> for several academic journals, including <a href="https://www.nature.com/nbt/">Nature Biotechnology</a>, <a href="https://www.nature.com/commsbio/">Communications Biology</a>, and <a href="https://academic.oup.com/bib">Briefings in Bioinformatics</a></a>.
-                </p>
-                <p>
-                  In 2024, I was awarded the <b>President’s Scholarship</b> by Sun Yat-sen University, and in 2025, I received the <b>National Scholarship</b>. I have achieved a <b>National Second Prize</b> in <a href="https://www.mcm.edu.cn/">China Undergraduate Mathematical Contest in Modeling</a> in 2019 and was selected for the <a href="https://ur.tencent.com/article/1463/">Tencent 2024 Rhinoceros Bird Elite Talent Program</a>, which recognizes <b>only about 50</b> individuals nationwide. Additionally, I received a recommendation for the <a href="https://www.cast.org.cn/xw/tzgg/ZH/art/2024/art_fe55abd6d25d4fbb8410aa979fc23307.html">2024 Young Talent Support Program by the China Association for Science and Technology</a>, specifically for doctoral students</a></a>.
-                </p>
-                <p style="text-align:center">
-                  <a href="mantrueemail@qq.com">Email</a> &nbsp;/&nbsp;
-                  <a href="https://github.com/">Github</a>
-                </p>
-              </td>
-              <td style="padding:2.5%;width:40%;max-width:40%">
-                <a href="images/yidongsong.pic.jpg"><img style="width:100%;max-width:100%;object-fit: cover; border-radius: 50%;" alt="profile photo" src="images/yidongsong.pic.jpg" class="hoverZoomLink"></a>
-              </td>
-            </tr>
+<!-- ==================== ENGLISH ==================== -->
+<section class="bio-page" data-lang="en" data-section="home">
+<h1>Home</h1>
+<div class="bio-intro">
+  <div class="bio-photo">
+    <span aria-hidden="true">YS</span>
+    <img alt="Yidong Song" decoding="async" width="640" height="800" src="assets/profile.jpg" srcset="assets/profile-320.jpg 320w, assets/profile.jpg 640w" sizes="(max-width:720px) 112px, 156px" onerror="this.hidden=true">
+  </div>
+  <div>
+    <h2>Yidong Song</h2>
+    <p class="bio-sub">Ph.D. · Specially Appointed Associate Researcher<br>School of Statistics and Data Science, Nankai University</p>
+    <p>AI for Science | Protein Design | AI for Biology</p>
+    <p class="bio-sub"><a href="https://my.nankai.edu.cn/stat/syd2/list.htm">Nankai University Profile</a> &nbsp;/&nbsp; <a href="https://github.com/yidongsong">GitHub</a> &nbsp;/&nbsp; <a href="mailto:songyd@nankai.edu.cn">Email</a></p>
+  </div>
+</div>
 
-	  </tbody></table>
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-              <tr>
-              <td style="padding:20px;width:100%;vertical-align:middle">
-                <h2>News</h2>
-        <p>
-		  <span style="color: red;">New !!</span> 2025.12 <span style="color: blue;">[<b>Nature Communications</b>] </span> De novo design of epitope-specific antibodies via a structure-driven computational workflow. </p>
-                <p>
-	    <p>
-		  <span style="color: red;">New !!</span> 2025.09 <span style="color: blue;">[<b>Cell Discovery</b>] </span> A synergistic generative-ranking framework for tailored design of therapeutic
-single-domain antibodies. </p>
-                <p>
-		<p>
-		  <span style="color: red;">New !!</span> 2025.09 Awarded the <b> National Scholarship </b> </p>
-                <p>
-         <p>
-		  <span style="color: red;">New !!</span> 2025.08 Recognized as a <b>Top Finalist</b> in the <a href="https://www.nature.com/articles/s41587-024-02469-9"><b>Nature Biotechnology</b> </a> Antibody Discovery and Design Challenge.</p>
-                <p>
-				  
-	    <p>
-		  <span style="color: red;">New !!</span> 2025.08 Invited to serve as a <b>Program Committee (PC) Member</b> for <a href="https://ieeebibm.org/BIBM2025/">BIBM 2025 </a>.</p>
-                <p>
-				  
-		<p>
-		  <span style="color: red;">New !!</span> 2024.12 [<b>Communications Biology</b>] Accurately predicting optimal conditions for microorganism proteins through geometric graph learning and language model!</p>
-                <p>
-		  <span style="color: red;">New !!</span> 2024.10 The recommendation for the 2024 Young Talent Support Program by the China Association for Science and Technology!</p>
-                  <p><span style="color: red;">New !!</span> 2024.09.18 <span style="color: blue;">[<b>Nature Communications</b>] </span> Accurately predicting enzyme functions through geometric graph learning on ESMFold-predicted structures! </p>
-                  <p> <span style="color: red;">New !!</span> 2024.09 Awarded the <b>Principal's Scholarship!</b> </p>
-		  <p> 2024.06 Selected for the <b>Tencent 2024 Rhinoceros Bird</b> Elite Talent Program! </p>
-		  <p> 2024.05.13[<b>Nucleic Acids Research</b>] GPSFun: geometry-aware protein sequence function predictions with language models! </p>
-		  <p> <span style="color: red;">New !!</span> 2023.10.11 [<b>Briefings in Bioinformatics</b>] Accurately identifying nucleic-acid-binding sites through geometric graph learning on language model predicted structures! </p>
-		  <p> <span style="color: red;">Cover article !!</span>2023.06.30[Synthetic Biology Journal] Application of deep learning in protein function prediction! </p>
-		  <p> <span style="color: red;">New !!</span>2023.5.18 [<b>Briefings in Bioinformatics</b>] Fast and accurate protein intrinsic disorder prediction by using a pretrained language model! </p>
-		  <p> 2022.11.23[<b>European Radiology</b>] Machine learning on MRI radiomic features: identification of molecular subtype alteration in breast cancer after neoadjuvant therapy!
-		</p>
-              </td>
-            </tr>
-          </tbody></table>
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-		  
-          </tbody></table>
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-              <tr>
-              <td style="padding:20px;width:100%;vertical-align:middle">
-                <h2>Publications</h2>
-                <p>
-                  I'm interested in AI4Science and look forward to the opportunity for dialogue and collaboration with you. Some papers are <span class="highlight">highlighted</span>.
-                </p>
-              </td>
-            </tr>
-          </tbody></table>
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+<p>I am a specially appointed associate researcher at the School of Statistics and Data Science, Nankai University. My research brings together artificial intelligence and life sciences, with an emphasis on computational protein modeling, molecular design and scientific AI agents.</p>
 
-    <tr onmouseout="ever_stop()" onmouseover="ever_start()">
-      <span class="highlight">
-      <td style="padding:20px;width:25%;vertical-align:middle">
-        <div class="one">
-          <div class="two" id='ever_image'>
-					  <img src='images/iggm.png' width=100%>
-					</div>
-          <img src='images/iggm.png' width=100%>
-        </div>
-        <script type="text/javascript">
-          function ever_start() {
-            document.getElementById('ever_image').style.opacity = "1";
-          }
+<p>My current research interests include:</p>
+<ul>
+  <li>Protein structure and function prediction</li>
+  <li>Protein design</li>
+  <li>Antibody drug design and optimization</li>
+  <li>Scientific AI agents</li>
+  <li>AI for synthetic biology</li>
+</ul>
 
-          function ever_stop() {
-            document.getElementById('ever_image').style.opacity = "0";
-          }
-          ever_stop()
+<p>I received my Ph.D. from Sun Yat-sen University and have conducted research at Tencent AI Lab, Tencent Life Science Laboratory and the National Supercomputing Center in Guangzhou. My research has appeared in <em>Nature Communications</em>, <em>Cell Discovery</em>, <em>Communications Biology</em>, <em>Nucleic Acids Research</em> and KDD.</p>
 
-			
-	</script>
-      </td>
-      <td style="padding:20px;width:75%;vertical-align:middle">
-        <a href="https://www.biorxiv.org/content/10.1101/2025.09.12.675771v1">
-			<span class="papertitle">A Generative Foundation Model for Antibody Design
-</span>
-        </a>
-        <br>
-				Rubo Wang, Fandi Wu, Jiale Shi, Yidong Song, Yu Kong, Jian Ma, Bing He, Qihong Yan, Tianlei Ying, Peilin Zhao, Xingyu Gao, Jianhua Yao.
-				<br>
-        <em>bioRxiv</em>, 2025
-        <br>
-        <a href="https://www.biorxiv.org/content/10.1101/2025.09.12.675771v1">Publish page</a>
-        <p></p>
-        <p>
-				IgGM, de novo antibody design, foundation model.
-        </p>
-      </td>
-    </tr>
-			  
-    <tr onmouseout="ever_stop()" onmouseover="ever_start()">
-      <span class="highlight">
-      <td style="padding:20px;width:25%;vertical-align:middle">
-        <div class="one">
-          <div class="two" id='ever_image'>
-					  <img src='images/tfold.png' width=100%>
-					</div>
-          <img src='images/tfold.png' width=100%>
-        </div>
-        <script type="text/javascript">
-          function ever_start() {
-            document.getElementById('ever_image').style.opacity = "1";
-          }
+<h2>Selected Publications</h2>
+<ol class="bio-papers bio-selected">
+  <li><strong>Song Y</strong>, Yuan Q, Chen S, et al. <span>Accurately predicting enzyme functions through geometric graph learning on ESMFold-predicted structures.</span> <span class="meta"><span class="venue">Nature Communications</span> · 2024 · First author. <a href="https://doi.org/10.1038/s41467-024-52533-w" rel="noopener noreferrer" target="_blank">[Paper]</a></span></li>
+  <li>Wu F, Zhao Y, …, <strong>Song Y</strong>, et al. <span>De novo design of epitope-specific antibodies via a structure-driven computational workflow.</span> <span class="meta"><span class="venue">Nature Communications</span> · 2025. <a href="https://doi.org/10.1038/s41467-025-67361-9" rel="noopener noreferrer" target="_blank">[Paper]</a></span></li>
+  <li>Kong Y, Shi J, …, <strong>Song Y</strong>, et al. <span>A synergistic generative-ranking framework for tailored design of therapeutic single-domain antibodies.</span> <span class="meta"><span class="venue">Cell Discovery</span> · 2025. <a href="https://doi.org/10.1038/s41421-025-00843-8" rel="noopener noreferrer" target="_blank">[Paper]</a></span></li>
+  <li>Niu C, Huang X, …, <strong>Song Y</strong>, et al. <span>R1-32-like public antibodies acquire tolerance to SARS-CoV-2 antigenic drift through somatic hypermutation.</span> <span class="meta"><span class="venue">PLOS Biology</span> · 2026 · Co-first author. <a href="https://doi.org/10.1371/journal.pbio.3003996" rel="noopener noreferrer" target="_blank">[Paper]</a></span></li>
+</ol>
+<p class="bio-sub"><a href="#publications">All publications →</a></p>
 
-          function ever_stop() {
-            document.getElementById('ever_image').style.opacity = "0";
-          }
-          ever_stop()
+<p>I welcome academic exchange and research collaboration with researchers, students and industry partners interested in AI for life sciences.</p>
 
-			
-	</script>
-      </td>
-      <td style="padding:20px;width:75%;vertical-align:middle">
-        <a href="https://www.nature.com/articles/s41467-025-67361-9">
-			<span class="papertitle">De novo design of epitope-specific antibodies via a structure-driven computational workflow
-</span>
-        </a>
-        <br>
-				Fandi Wu, Yu Zhao, JiaXiang Wu, Biaobin Jiang, Bing He, Longkai Huang, Chenchen Qin, Yang Xiao, Fan Yang, Rubo Wang, Ningqiao Huang, Huaxian Jia, Yuyi Liu, Houtim Lai, Tingyang Xu, Fang Wang, Zihan Wu, Yidong Song, Shaoning Li, Wei Liu, Yu Rong, Peilin Zhao & Jianhua Yao.
-				<br>
-        <em>Nature Communications</em>, 2025
-        <br>
-        <a href="https://www.nature.com/articles/s41467-025-67361-9">Publish page</a>
-        <p></p>
-        <p>
-				tFold, antibody design, protein structure prediction.
-        </p>
-      </td>
-    </tr>
-			  
-	<tr onmouseout="ever_stop()" onmouseover="ever_start()">
-      <span class="highlight">
-      <td style="padding:20px;width:25%;vertical-align:middle">
-        <div class="one">
-          <div class="two" id='ever_image'>
-					  <img src='images/cell discovery.png' width=100%>
-					</div>
-          <img src='images/cell discovery.png' width=100%>
-        </div>
-        <script type="text/javascript">
-          function ever_start() {
-            document.getElementById('ever_image').style.opacity = "1";
-          }
+<p><strong>Email:</strong> <a href="mailto:songyd@nankai.edu.cn">songyd@nankai.edu.cn</a><br>
+<strong>Office:</strong> Fansun Building, Room 131, Nankai University</p>
 
-          function ever_stop() {
-            document.getElementById('ever_image').style.opacity = "0";
-          }
-          ever_stop()
+<div class="bio-links">
+  <a data-page="publications" href="#publications">Publications</a>
+  <a data-page="group" href="#group">Group</a>
+  <a data-page="join" href="#join">Join Us</a>
+</div>
+</section>
 
-			
-	</script>
-      </td>
-      <td style="padding:20px;width:75%;vertical-align:middle">
-        <a href="https://www.nature.com/articles/s41421-025-00843-8">
-			<span class="papertitle">A synergistic generative-ranking framework for tailored design of therapeutic single-domain antibodies
-</span>
-        </a>
-        <br>
-				Yu Kong, Jiale Shi, Fandi Wu, Ting Zhao, Rubo Wang, Xiaoyi Zhu, Qingyuan Xu,Yidong Song, Quanxiao Li, Yulu Wang, Xingyu Gao, Yuedong Yang, Yi Feng, Zifei Wang, Weifeng Ge, Yanling Wu, Zhenlin Yang, Jianhua Yao, Tianlei Ying.
-				<br>
-        <em>Cell Discovery</em>, 2025
-        <br>
-        <a href="https://www.nature.com/articles/s41421-025-00843-8">Publish page</a>
-        <p></p>
-        <p>
-				antibody design, single-domain antibodies, diffusion model.
-        </p>
-      </td>
-    </tr>
-			  
-    <tr onmouseout="ever_stop()" onmouseover="ever_start()">
-      <span class="highlight">
-      <td style="padding:20px;width:25%;vertical-align:middle">
-        <div class="one">
-          <div class="two" id='ever_image'>
-					  <img src='images/GeoPoc.jpg' width=100%>
-					</div>
-          <img src='images/GeoPoc.jpg' width=100%>
-        </div>
-        <script type="text/javascript">
-          function ever_start() {
-            document.getElementById('ever_image').style.opacity = "1";
-          }
+<section class="bio-page" data-lang="en" data-section="publications" hidden>
+<h1>Publications</h1>
+<p class="bio-sub">13 papers and conference papers, plus 3 preprints. Author roles follow the Nankai University profile; author lists are abbreviated for readability.</p>
+<h2>Papers and Conference Proceedings</h2>
+<ol class="bio-papers">
+  <li>Niu C, Huang X, …, <strong>Song Y</strong>, et al. <span>R1-32-like public antibodies acquire tolerance to SARS-CoV-2 antigenic drift through somatic hypermutation.</span> <span class="meta"><em>PLOS Biology</em> · 2026 · Co-first author. <a href="https://doi.org/10.1371/journal.pbio.3003996" rel="noopener noreferrer" target="_blank">[Paper]</a></span></li>
+  <li>Tang Z, Wang F, …, <strong>Song Y</strong>, et al. <span>scTransMIL Bridges Patient-Level Phenotypes and Single-Cell Transcriptomics for Cancer Screening and Heterogeneity Inference.</span> <span class="meta"><em>Nature Communications</em> · 2026. <a href="https://scholar.google.com/scholar?q=scTransMIL+Bridges+Patient-Level+Phenotypes+and+Single-Cell+Transcriptomics+for+Cancer+Screening+and+Heterogeneity+Inference" rel="noopener noreferrer" target="_blank">[Search paper]</a></span></li>
+  <li>Hu C, …, <strong>Song Y</strong>, Zheng Y. <span>A Sliced-Wasserstein Framework on Correlation Matrices for EEG Decoding.</span> <span class="meta"><em>KDD 2026 / arXiv</em> · 2026 · Co-corresponding author. <a href="https://arxiv.org/abs/2606.06104" rel="noopener noreferrer" target="_blank">[Paper]</a></span></li>
+  <li>Tian Z, Zhou J, …, <strong>Song Y</strong>, et al. <span>PRIME: A Pretrained Representation–Induced Model for 3D Molecules in De Novo Binder Design.</span> <span class="meta"><em>KDD 2026</em> · 2026. <a href="https://scholar.google.com/scholar?q=PRIME%3A+A+Pretrained+Representation%E2%80%93Induced+Model+for+3D+Molecules+in+De+Novo+Binder+Design" rel="noopener noreferrer" target="_blank">[Search paper]</a></span></li>
+  <li>Wu F, Zhao Y, …, <strong>Song Y</strong>, et al. <span>De novo design of epitope-specific antibodies via a structure-driven computational workflow.</span> <span class="meta"><em>Nature Communications</em> · 2025. <a href="https://doi.org/10.1038/s41467-025-67361-9" rel="noopener noreferrer" target="_blank">[Paper]</a></span></li>
+  <li>Kong Y, Shi J, …, <strong>Song Y</strong>, et al. <span>A synergistic generative-ranking framework for tailored design of therapeutic single-domain antibodies.</span> <span class="meta"><em>Cell Discovery</em> · 2025. <a href="https://doi.org/10.1038/s41421-025-00843-8" rel="noopener noreferrer" target="_blank">[Paper]</a></span></li>
+  <li><strong>Song Y</strong>, Yuan Q, Chen S, et al. <span>Accurately predicting enzyme functions through geometric graph learning on ESMFold-predicted structures.</span> <span class="meta"><em>Nature Communications</em> · 2024 · First author. <a href="https://doi.org/10.1038/s41467-024-52533-w" rel="noopener noreferrer" target="_blank">[Paper]</a></span></li>
+  <li>Zhu M, <strong>Song Y</strong>, Yuan Q, et al. <span>Accurately predicting optimal conditions for microorganism proteins through geometric graph learning and language model.</span> <span class="meta"><em>Communications Biology</em> · 2024 · Co-first author. <a href="https://doi.org/10.1038/s42003-024-07436-3" rel="noopener noreferrer" target="_blank">[Paper]</a></span></li>
+  <li>Yuan Q, Tian C, <strong>Song Y</strong>, et al. <span>GPSFun: geometry-aware protein sequence function predictions with language models.</span> <span class="meta"><em>Nucleic Acids Research</em> · 2024. <a href="https://doi.org/10.1093/nar/gkae381" rel="noopener noreferrer" target="_blank">[Paper]</a></span></li>
+  <li><strong>Song Y</strong>, Yuan Q, Zhao H, et al. <span>Accurately identifying nucleic-acid-binding sites through geometric graph learning on language model predicted structures.</span> <span class="meta"><em>Briefings in Bioinformatics</em> · 2023 · First author. <a href="https://doi.org/10.1093/bib/bbad360" rel="noopener noreferrer" target="_blank">[Paper]</a></span></li>
+  <li><strong>Song Y</strong>, Yuan Q, Chen S, et al. <span>Fast and accurate protein intrinsic disorder prediction by using a pretrained language model.</span> <span class="meta"><em>Briefings in Bioinformatics</em> · 2023 · First author. <a href="https://doi.org/10.1093/bib/bbad173" rel="noopener noreferrer" target="_blank">[Paper]</a></span></li>
+  <li><strong>Song Y</strong>, Yuan Q, Yang Y. <span>Application of deep learning in protein function prediction.</span> <span class="meta"><em>Synthetic Biology Journal</em> · 2023 · First author · Cover article. <a href="https://scholar.google.com/scholar?q=Application+of+deep+learning+in+protein+function+prediction" rel="noopener noreferrer" target="_blank">[Search paper]</a></span></li>
+  <li>Liu HQ, Lin SY, <strong>Song YD</strong>, et al. <span>Machine learning on MRI radiomic features: identification of molecular subtype alteration in breast cancer after neoadjuvant therapy.</span> <span class="meta"><em>European Radiology</em> · 2023. <a href="https://scholar.google.com/scholar?q=Machine+learning+on+MRI+radiomic+features%3A+identification+of+molecular+subtype+alteration+in+breast+cancer+after+neoadjuvant+therapy" rel="noopener noreferrer" target="_blank">[Search paper]</a></span></li>
+</ol>
+<h2>Preprints</h2>
+<ol class="bio-papers">
+  <li><strong>Song Y</strong>, Wu F, Wang R, et al. <span>Optimizing broadly neutralizing antibodies via all-atom interaction modeling and pre-trained language models.</span> <span class="meta"><em>bioRxiv</em> · 2026 · First author. <a href="https://doi.org/10.1101/2026.01.20.700456" rel="noopener noreferrer" target="_blank">[Paper]</a></span></li>
+  <li>Wang R, Wu F, …, <strong>Song Y</strong>, et al. <span>A generative foundation model for antibody design.</span> <span class="meta"><em>bioRxiv</em> · 2025 · Co-first author. <a href="https://doi.org/10.1101/2025.09.12.675771" rel="noopener noreferrer" target="_blank">[Paper]</a></span></li>
+  <li>Yan Q, Huang X, …, <strong>Song Y</strong>, et al. <span>AI recognizes convergent somatic hypermutation signatures to allow the discovery of variant-resilient broadly neutralizing antibodies.</span> <span class="meta"><em>bioRxiv</em> · 2025 · Co-first author. <a href="https://doi.org/10.1101/2025.12.10.693372" rel="noopener noreferrer" target="_blank">[Paper]</a></span></li>
+</ol>
+</section>
 
-          function ever_stop() {
-            document.getElementById('ever_image').style.opacity = "0";
-          }
-          ever_stop()
+<section class="bio-page" data-lang="en" data-section="group" hidden>
+<h1>Group</h1>
+<h2>Research</h2>
+<p>Our research interests lie at the intersection of artificial intelligence, protein science and computational biology.</p>
+<ul>
+  <li>Protein structure and function prediction</li>
+  <li>Protein design</li>
+  <li>Antibody drug design and optimization</li>
+  <li>Scientific AI agents</li>
+  <li>AI for synthetic biology</li>
+</ul>
+<h2>Principal Contact</h2>
+<p><strong>Yidong Song, Ph.D.</strong><br>
+School of Statistics and Data Science, Nankai University<br>
+<a href="mailto:songyd@nankai.edu.cn">songyd@nankai.edu.cn</a></p>
+<h2>Members</h2>
+<p>Group member information will be updated when available.</p>
+<p>For research collaboration and student inquiries, please see <a data-page="join" href="#join">Join Us</a>.</p>
+</section>
 
-			
-	</script>
-      </td>
-      <td style="padding:20px;width:75%;vertical-align:middle">
-        <a href="https://www.nature.com/articles/s42003-024-07436-3">
-			<span class="papertitle">Accurately predicting optimal conditions for microorganism proteins through geometric graph learning and language model
-</span>
-        </a>
-        <br>
-				<a href="https://orcid.org/0009-0006-8225-9922">Mingming Zhu</a>,
-	                        <a href="http://biomed.nscc-gz.cn/sail/user:songyd/"><b>Yidong Song</b></a>, 
-				<a href="http://biomed.nscc-gz.cn/sail/user:qianmu/">Qianmu Yuan</a>,
-        <a href="http://biomed.nscc-gz.cn/sail/user:yueyang">Yuedong Yang</a>
-				<br>
-        <em>Communications Biology</em>, 2024
-        <br>
-        <a href="https://www.nature.com/articles/s42003-024-07436-3">Publish page</a>
-        <p></p>
-        <p>
-				language model, microorganism proteins, graph learning.
-        </p>
-      </td>
-    </tr>
-    <tr onmouseout="ever_stop()" onmouseover="ever_start()">
-      <span class="highlight">
-      <td style="padding:20px;width:25%;vertical-align:middle">
-        <div class="one">
-          <div class="two" id='ever_image'>
-					  <!--<img src='images/GeoPoc.jpg' width=100%>-->
-					</div>
-          <img src='images/GraphEC.webp' width=100%>
-        </div>
-        <script type="text/javascript">
-          function ever_start() {
-            document.getElementById('ever_image').style.opacity = "1";
-          }
+<section class="bio-page" data-lang="en" data-section="join" hidden>
+<h1>Join Us</h1>
+<p>Students interested in AI for life sciences, protein design and computational biology are welcome to get in touch about research training and potential collaboration.</p>
+<h2>Research Interests</h2>
+<ul>
+  <li>Protein structure and function prediction</li>
+  <li>Protein design</li>
+  <li>Antibody drug design and optimization</li>
+  <li>Scientific AI agents</li>
+  <li>AI for synthetic biology</li>
+</ul>
+<h2>Who Should Contact Us?</h2>
+<p>Students with backgrounds in mathematics, statistics, computer science, artificial intelligence, bioinformatics or life sciences are welcome. Please include a CV, relevant research or project experience, and your research interests.</p>
+<p>Graduate admission eligibility, available places and training requirements are subject to the official policies of Nankai University and the School.</p>
+<p><strong>Email:</strong> <a href="mailto:songyd@nankai.edu.cn">songyd@nankai.edu.cn</a><br>
+<strong>Office:</strong> Fansun Building, Room 131, Nankai University</p>
+</section>
 
-          function ever_stop() {
-            document.getElementById('ever_image').style.opacity = "0";
-          }
-          ever_stop()
-			
-	</script>
-      </td>
-      <td style="padding:20px;width:75%;vertical-align:middle">
-        <a href="https://www.nature.com/articles/s41467-024-52533-w">
-			<span class="papertitle">Accurately predicting enzyme functions through geometric graph learning on ESMFold-predicted structures
-</span>
-        </a>
-        <br>
-				<a href="http://biomed.nscc-gz.cn/sail/user:songyd/"><b>Yidong Song</b></a>, 
-				<a href="http://biomed.nscc-gz.cn/sail/user:qianmu/">Qianmu Yuan</a>,
-				<a href="http://biomed.nscc-gz.cn/sail/user:shengchen/">Sheng Chen</a>,
-        <a href="http://biomed.nscc-gz.cn/sail/user:yuansong/">Yuansong Zeng</a>,
-        <a href="https://www.gzsys.org.cn/node/14891">Huiying Zhao</a>,
-        <a href="http://biomed.nscc-gz.cn/sail/user:yueyang">Yuedong Yang</a>
-				<br>
-        <em>Nature Communications</em>, 2024
-        <br>
-        <a href="https://www.nature.com/articles/s41467-024-52533-w">Publish page</a>
-        <p></p>
-        <p>
-				Enzyme function, Predicted protein structures, Geometric graph learning, Label diffusion.
-        </p>
-      </td>
-    </tr>
+<section class="bio-page" data-lang="en" data-section="news" hidden>
+<h1>News</h1>
+<ul>
+  <li><strong>2026</strong> — Nankai University faculty profile updated with research in KDD 2026, PLOS Biology and Nature Communications.</li>
+  <li><strong>2025.12</strong> — <em>Nature Communications</em>: structure-driven de novo design of epitope-specific antibodies.</li>
+  <li><strong>2025.09</strong> — <em>Cell Discovery</em>: a generative-ranking framework for therapeutic single-domain antibodies; National Scholarship.</li>
+  <li><strong>2025.08</strong> — Top Finalists, AIntibody Global Antibody Discovery and Design Competition.</li>
+  <li><strong>2024</strong> — <em>Nature Communications</em>: enzyme function prediction using ESMFold-predicted structures; selected for the CAST doctoral Young Elite Scientists Sponsorship Program and the Tencent Rhino-Bird Elite Talent Program.</li>
+</ul>
+<h2>Honors and Academic Service</h2>
+<ul>
+  <li>2025 · National Scholarship; AIntibody Global Antibody Discovery and Design Competition, Top Finalists</li>
+  <li>2024 · CAST doctoral Young Elite Scientists Sponsorship Program; Tencent Rhino-Bird Elite Talent Program; 4th Shenzhen Outstanding Scientific and Technological Academic Paper; Sun Yat-sen University President's Scholarship</li>
+  <li>2023 · Cover article, <em>Synthetic Biology Journal</em></li>
+  <li>2019 · National Second Prize, China Undergraduate Mathematical Contest in Modeling</li>
+</ul>
+<p>Academic service includes reviewing for <em>Nature Biotechnology</em>, <em>Communications Biology</em>, KDD 2026 and ICML 2026; program committee service for BIBM 2025/2026; and corresponding membership of the CCF Technical Committee on Bioinformatics.</p>
+</section>
 
-    <tr onmouseout="ever_stop()" onmouseover="ever_start()">
-      <td style="padding:20px;width:25%;vertical-align:middle">
-        <div class="one">
-          <div class="two" id='ever_image'>
-					  <!--<img src='images/GraphEC.webp' width=100%>-->
-					</div>
-          <img src='images/GLMSite.jpg' width=100%>
-        </div>
-        <script type="text/javascript">
-          function ever_start() {
-            document.getElementById('ever_image').style.opacity = "1";
-          }
+<!-- ==================== 中文 ==================== -->
+<section class="bio-page" data-lang="zh" data-section="home" hidden>
+<h1>首页</h1>
+<div class="bio-intro">
+  <div class="bio-photo">
+    <span aria-hidden="true">YS</span>
+    <img alt="宋益东" decoding="async" width="640" height="800" src="assets/profile.jpg" srcset="assets/profile-320.jpg 320w, assets/profile.jpg 640w" sizes="(max-width:720px) 112px, 156px" onerror="this.hidden=true">
+  </div>
+  <div>
+    <h2>宋益东</h2>
+    <p class="bio-sub">博士 · 特聘副研究员<br>南开大学统计与数据科学学院</p>
+    <p>科学智能 | 蛋白质设计 | AI 生物学</p>
+    <p class="bio-sub"><a href="https://my.nankai.edu.cn/stat/syd2/list.htm">南开大学教师主页</a> &nbsp;/&nbsp; <a href="https://github.com/yidongsong">GitHub</a> &nbsp;/&nbsp; <a href="mailto:songyd@nankai.edu.cn">邮箱</a></p>
+  </div>
+</div>
 
-          function ever_stop() {
-            document.getElementById('ever_image').style.opacity = "0";
-          }
-	
-          ever_stop()
-        </script>
-      </td>
-      <td style="padding:20px;width:75%;vertical-align:middle">
-        <a href="https://academic.oup.com/bib/article/24/6/bbad360/7306822?login=false">
-			<span class="papertitle">Accurately identifying nucleic-acid-binding sites through geometric graph learning on language model predicted structures
-</span>
-        </a>
-        <br>
-				<a href="http://biomed.nscc-gz.cn/sail/user:songyd/"><b>Yidong Song</b></a>, 
-				<a href="http://biomed.nscc-gz.cn/sail/user:qianmu/">Qianmu Yuan</a>,
-        <a href="https://www.gzsys.org.cn/node/14891">Huiying Zhao</a>,
-        <a href="http://biomed.nscc-gz.cn/sail/user:yueyang">Yuedong Yang</a>
-				<br>
-        <em>Briefings in Bioinformatics</em>, 2024
-        <br>
-        <a href="https://academic.oup.com/bib/article/24/6/bbad360/7306822?login=false">Publish page</a>
-        <p></p>
-        <p>
-				nucleic acids, geometric graph learning, binding sites, pre-trained language model.
-        </p>
-      </td>
-    </tr>
+<p>我现任南开大学统计与数据科学学院特聘副研究员，研究聚焦人工智能与生命科学的交叉，重点关注计算蛋白质建模、分子设计及科学智能体。</p>
 
-    <tr onmouseout="ever_stop()" onmouseover="ever_start()">
-      <td style="padding:20px;width:25%;vertical-align:middle">
-        <div class="one">
-          <div class="two" id='ever_image'>
-					  <img src='images/LMDisorder.jpg' width=100%>
-					</div>
-          <img src='images/LMDisorder.jpg' width=100%>
-        </div>
-        <script type="text/javascript">
-          function ever_start() {
-            document.getElementById('ever_image').style.opacity = "1";
-          }
+<p>目前主要研究方向包括：</p>
+<ul>
+  <li>蛋白质结构与功能预测</li>
+  <li>蛋白质设计</li>
+  <li>抗体药物设计与优化</li>
+  <li>科学智能体（AI Agent）</li>
+  <li>AI 合成生物学</li>
+</ul>
 
-          function ever_stop() {
-            document.getElementById('ever_image').style.opacity = "0";
-          }
-          ever_stop()
-        </script>
-      </td>
-      <td style="padding:20px;width:75%;vertical-align:middle">
-        <a href="https://academic.oup.com/bib/article/24/4/bbad173/7171415?login=false">
-			<span class="papertitle">Fast and accurate protein intrinsic disorder prediction by using a pretrained language model
-</span>
-        </a>
-        <br>
-				<a href="http://biomed.nscc-gz.cn/sail/user:songyd/"><b>Yidong Song</b></a>, 
-				<a href="http://biomed.nscc-gz.cn/sail/user:qianmu/">Qianmu Yuan</a>,
-	<a href="http://biomed.nscc-gz.cn/sail/user:shengchen">Sheng Chen</a>,
-	<a href="http://biomed.nscc-gz.cn/sail/user:chenken">Ken Chen</a>,
-        <a href="https://www.szbl.ac.cn/scientificresearch/researchteam/934.html">Yaoqi Zhou</a>,
-        <a href="http://biomed.nscc-gz.cn/sail/user:yueyang">Yuedong Yang</a>
-				<br>
-        <em>Briefings in Bioinformatics</em>, 2023
-        <br>
-        <a href="https://academic.oup.com/bib/article/24/4/bbad173/7171415?login=false">Publish page</a>
-        <p></p>
-        <p>
-				Protein intrinsic disorder, ProtTrans language model, Transformer networks
-        </p>
-      </td>
-    </tr>
+<p>我博士毕业于中山大学，曾在腾讯 AI Lab、腾讯生命科学实验室和国家超级计算广州中心开展科研工作。相关研究发表于 <em>Nature Communications</em>、<em>Cell Discovery</em>、<em>Communications Biology</em>、<em>Nucleic Acids Research</em> 及 KDD 等期刊和会议。</p>
 
-    <tr onmouseout="ever_stop()" onmouseover="ever_start()">
-      <td style="padding:20px;width:25%;vertical-align:middle">
-        <div class="one">
-          <div class="two" id='ever_image'>
-					  <img src='images/sbj.jpg' width=100%>
-					</div>
-          <img src='images/sbj.jpg' width=100%>
-        </div>
-        <script type="text/javascript">
-          function ever_start() {
-            document.getElementById('ever_image').style.opacity = "1";
-          }
+<h2>代表性成果</h2>
+<ol class="bio-papers bio-selected">
+  <li><strong>Song Y</strong>, Yuan Q, Chen S, et al. <span>Accurately predicting enzyme functions through geometric graph learning on ESMFold-predicted structures.</span> <span class="meta"><span class="venue">Nature Communications</span> · 2024 · 第一作者. <a href="https://doi.org/10.1038/s41467-024-52533-w" rel="noopener noreferrer" target="_blank">[论文]</a></span></li>
+  <li>Wu F, Zhao Y, …, <strong>Song Y</strong>, et al. <span>De novo design of epitope-specific antibodies via a structure-driven computational workflow.</span> <span class="meta"><span class="venue">Nature Communications</span> · 2025. <a href="https://doi.org/10.1038/s41467-025-67361-9" rel="noopener noreferrer" target="_blank">[论文]</a></span></li>
+  <li>Kong Y, Shi J, …, <strong>Song Y</strong>, et al. <span>A synergistic generative-ranking framework for tailored design of therapeutic single-domain antibodies.</span> <span class="meta"><span class="venue">Cell Discovery</span> · 2025. <a href="https://doi.org/10.1038/s41421-025-00843-8" rel="noopener noreferrer" target="_blank">[论文]</a></span></li>
+  <li>Niu C, Huang X, …, <strong>Song Y</strong>, et al. <span>R1-32-like public antibodies acquire tolerance to SARS-CoV-2 antigenic drift through somatic hypermutation.</span> <span class="meta"><span class="venue">PLOS Biology</span> · 2026 · 共同第一作者. <a href="https://doi.org/10.1371/journal.pbio.3003996" rel="noopener noreferrer" target="_blank">[论文]</a></span></li>
+</ol>
+<p class="bio-sub"><a href="#publications">全部科研成果 →</a></p>
 
-          function ever_stop() {
-            document.getElementById('ever_image').style.opacity = "0";
-          }
-          ever_stop()
-        </script>
-      </td>
-      <td style="padding:20px;width:75%;vertical-align:middle">
-        <a href="https://synbioj.cip.com.cn/EN/abstract/abstract358.shtml">
-			<span class="papertitle">Application of deep learning in protein function prediction
-</span>
-        </a>
-        <br>
-				<a href="http://biomed.nscc-gz.cn/sail/user:songyd/"><b>Yidong Song</b></a>, 
-				<a href="http://biomed.nscc-gz.cn/sail/user:qianmu/">Qianmu Yuan</a>,
-        <a href="http://biomed.nscc-gz.cn/sail/user:yueyang">Yuedong Yang</a>
-				<br>
-        <em>Synthetic Biology Journal</em>, 2023
-        <br>
-        <a href="https://synbioj.cip.com.cn/EN/abstract/abstract358.shtml">Publish page</a>
-        <p></p>
-        <p>
-				Protein function, Gene ontology, binding sites
-        </p>
-      </td>
-    </tr>
+<p>欢迎对人工智能与生命科学交叉研究感兴趣的科研人员、学生及产业伙伴开展学术交流与科研合作。</p>
 
-    <tr onmouseout="ever_stop()" onmouseover="ever_start()">
-      <td style="padding:20px;width:25%;vertical-align:middle">
-        <div class="one">
-          <div class="two" id='ever_image'>
-					  <img src='images/GPSFun.jpeg' width=100%>
-					</div>
-          <img src='images/GPSFun.jpeg' width=100%>
-        </div>
-        <script type="text/javascript">
-          function ever_start() {
-            document.getElementById('ever_image').style.opacity = "1";
-          }
+<p><strong>邮箱：</strong> <a href="mailto:songyd@nankai.edu.cn">songyd@nankai.edu.cn</a><br>
+<strong>办公地点：</strong> 南开大学范孙楼 131 室</p>
 
-          function ever_stop() {
-            document.getElementById('ever_image').style.opacity = "0";
-          }
-          ever_stop()
-        </script>
-      </td>
-      <td style="padding:20px;width:75%;vertical-align:middle">
-        <a href="https://academic.oup.com/nar/article/52/W1/W248/7670905?login=false">
-			<span class="papertitle">GPSFun: geometry-aware protein sequence function predictions with language models
-</span>
-        </a>
-        <br> 
-				<a href="http://biomed.nscc-gz.cn/sail/user:qianmu/">Qianmu Yuan</a>,
-	                        <a> Chong Tian </a>,
-	                        <a href="http://biomed.nscc-gz.cn/sail/user:songyd/"><b>Yidong Song</b></a>,
-	                        <a> Peihua Ou </a>,
-	                        <a> Mingming Zhu </a>,
-	<a href="https://www.gzsys.org.cn/node/14891">Huiying Zhao</a>,                      
-        <a href="http://biomed.nscc-gz.cn/sail/user:yueyang">Yuedong Yang</a>
-				<br>
-        <em>Nucleic Acids Research</em>, 2024
-        <br>
-        <a href="https://academic.oup.com/nar/article/52/W1/W248/7670905?login=false">Publish page</a>
-        <p></p>
-        <p>
-				Protein–ligand binding sites, Gene ontologies, Subcellular locations, protein solubility
-        </p>
-      </td>
-    </tr>
+<div class="bio-links">
+  <a data-page="publications" href="#publications">科研成果</a>
+  <a data-page="group" href="#group">课题组</a>
+  <a data-page="join" href="#join">招生与合作</a>
+</div>
+</section>
 
-    <tr onmouseout="ever_stop()" onmouseover="ever_start()">
-      <td style="padding:20px;width:25%;vertical-align:middle">
-        <div class="one">
-          <div class="two" id='ever_image'>
-					  <img src='images/eur.jpg' width=100%>
-					</div>
-          <img src='images/eur.jpg' width=100%>
-        </div>
-        <script type="text/javascript">
-          function ever_start() {
-            document.getElementById('ever_image').style.opacity = "1";
-          }
+<section class="bio-page" data-lang="zh" data-section="publications" hidden>
+<h1>科研成果</h1>
+<p class="bio-sub">13 项论文及会议成果、3 项预印本。作者贡献依据南开大学教师主页；为便于阅读，作者列表有所简写。</p>
+<h2>论文与会议成果</h2>
+<ol class="bio-papers">
+  <li>Niu C, Huang X, …, <strong>Song Y</strong>, et al. <span>R1-32-like public antibodies acquire tolerance to SARS-CoV-2 antigenic drift through somatic hypermutation.</span> <span class="meta"><em>PLOS Biology</em> · 2026 · 共同第一作者. <a href="https://doi.org/10.1371/journal.pbio.3003996" rel="noopener noreferrer" target="_blank">[论文]</a></span></li>
+  <li>Tang Z, Wang F, …, <strong>Song Y</strong>, et al. <span>scTransMIL Bridges Patient-Level Phenotypes and Single-Cell Transcriptomics for Cancer Screening and Heterogeneity Inference.</span> <span class="meta"><em>Nature Communications</em> · 2026. <a href="https://scholar.google.com/scholar?q=scTransMIL+Bridges+Patient-Level+Phenotypes+and+Single-Cell+Transcriptomics+for+Cancer+Screening+and+Heterogeneity+Inference" rel="noopener noreferrer" target="_blank">[检索论文]</a></span></li>
+  <li>Hu C, …, <strong>Song Y</strong>, Zheng Y. <span>A Sliced-Wasserstein Framework on Correlation Matrices for EEG Decoding.</span> <span class="meta"><em>KDD 2026 / arXiv</em> · 2026 · 共同通讯作者. <a href="https://arxiv.org/abs/2606.06104" rel="noopener noreferrer" target="_blank">[论文]</a></span></li>
+  <li>Tian Z, Zhou J, …, <strong>Song Y</strong>, et al. <span>PRIME: A Pretrained Representation–Induced Model for 3D Molecules in De Novo Binder Design.</span> <span class="meta"><em>KDD 2026</em> · 2026. <a href="https://scholar.google.com/scholar?q=PRIME%3A+A+Pretrained+Representation%E2%80%93Induced+Model+for+3D+Molecules+in+De+Novo+Binder+Design" rel="noopener noreferrer" target="_blank">[检索论文]</a></span></li>
+  <li>Wu F, Zhao Y, …, <strong>Song Y</strong>, et al. <span>De novo design of epitope-specific antibodies via a structure-driven computational workflow.</span> <span class="meta"><em>Nature Communications</em> · 2025. <a href="https://doi.org/10.1038/s41467-025-67361-9" rel="noopener noreferrer" target="_blank">[论文]</a></span></li>
+  <li>Kong Y, Shi J, …, <strong>Song Y</strong>, et al. <span>A synergistic generative-ranking framework for tailored design of therapeutic single-domain antibodies.</span> <span class="meta"><em>Cell Discovery</em> · 2025. <a href="https://doi.org/10.1038/s41421-025-00843-8" rel="noopener noreferrer" target="_blank">[论文]</a></span></li>
+  <li><strong>Song Y</strong>, Yuan Q, Chen S, et al. <span>Accurately predicting enzyme functions through geometric graph learning on ESMFold-predicted structures.</span> <span class="meta"><em>Nature Communications</em> · 2024 · 第一作者. <a href="https://doi.org/10.1038/s41467-024-52533-w" rel="noopener noreferrer" target="_blank">[论文]</a></span></li>
+  <li>Zhu M, <strong>Song Y</strong>, Yuan Q, et al. <span>Accurately predicting optimal conditions for microorganism proteins through geometric graph learning and language model.</span> <span class="meta"><em>Communications Biology</em> · 2024 · 共同第一作者. <a href="https://doi.org/10.1038/s42003-024-07436-3" rel="noopener noreferrer" target="_blank">[论文]</a></span></li>
+  <li>Yuan Q, Tian C, <strong>Song Y</strong>, et al. <span>GPSFun: geometry-aware protein sequence function predictions with language models.</span> <span class="meta"><em>Nucleic Acids Research</em> · 2024. <a href="https://doi.org/10.1093/nar/gkae381" rel="noopener noreferrer" target="_blank">[论文]</a></span></li>
+  <li><strong>Song Y</strong>, Yuan Q, Zhao H, et al. <span>Accurately identifying nucleic-acid-binding sites through geometric graph learning on language model predicted structures.</span> <span class="meta"><em>Briefings in Bioinformatics</em> · 2023 · 第一作者. <a href="https://doi.org/10.1093/bib/bbad360" rel="noopener noreferrer" target="_blank">[论文]</a></span></li>
+  <li><strong>Song Y</strong>, Yuan Q, Chen S, et al. <span>Fast and accurate protein intrinsic disorder prediction by using a pretrained language model.</span> <span class="meta"><em>Briefings in Bioinformatics</em> · 2023 · 第一作者. <a href="https://doi.org/10.1093/bib/bbad173" rel="noopener noreferrer" target="_blank">[论文]</a></span></li>
+  <li><strong>Song Y</strong>, Yuan Q, Yang Y. <span>Application of deep learning in protein function prediction.</span> <span class="meta"><em>Synthetic Biology Journal</em> · 2023 · 第一作者 · 封面文章. <a href="https://scholar.google.com/scholar?q=Application+of+deep+learning+in+protein+function+prediction" rel="noopener noreferrer" target="_blank">[检索论文]</a></span></li>
+  <li>Liu HQ, Lin SY, <strong>Song YD</strong>, et al. <span>Machine learning on MRI radiomic features: identification of molecular subtype alteration in breast cancer after neoadjuvant therapy.</span> <span class="meta"><em>European Radiology</em> · 2023. <a href="https://scholar.google.com/scholar?q=Machine+learning+on+MRI+radiomic+features%3A+identification+of+molecular+subtype+alteration+in+breast+cancer+after+neoadjuvant+therapy" rel="noopener noreferrer" target="_blank">[检索论文]</a></span></li>
+</ol>
+<h2>预印本</h2>
+<ol class="bio-papers">
+  <li><strong>Song Y</strong>, Wu F, Wang R, et al. <span>Optimizing broadly neutralizing antibodies via all-atom interaction modeling and pre-trained language models.</span> <span class="meta"><em>bioRxiv</em> · 2026 · 第一作者. <a href="https://doi.org/10.1101/2026.01.20.700456" rel="noopener noreferrer" target="_blank">[论文]</a></span></li>
+  <li>Wang R, Wu F, …, <strong>Song Y</strong>, et al. <span>A generative foundation model for antibody design.</span> <span class="meta"><em>bioRxiv</em> · 2025 · 共同第一作者. <a href="https://doi.org/10.1101/2025.09.12.675771" rel="noopener noreferrer" target="_blank">[论文]</a></span></li>
+  <li>Yan Q, Huang X, …, <strong>Song Y</strong>, et al. <span>AI recognizes convergent somatic hypermutation signatures to allow the discovery of variant-resilient broadly neutralizing antibodies.</span> <span class="meta"><em>bioRxiv</em> · 2025 · 共同第一作者. <a href="https://doi.org/10.1101/2025.12.10.693372" rel="noopener noreferrer" target="_blank">[论文]</a></span></li>
+</ol>
+</section>
 
-          function ever_stop() {
-            document.getElementById('ever_image').style.opacity = "0";
-          }
-          ever_stop()
-        </script>
-      </td>
-      <td style="padding:20px;width:75%;vertical-align:middle">
-        <a href="https://link.springer.com/article/10.1007/s00330-022-09264-7?fromPaywallRec=true">
-			<span class="papertitle">Machine learning on MRI radiomic features: identification of molecular subtype alteration in breast cancer after neoadjuvant therapy
-</span>
-        </a>
-        <br> 
-				<a>Hai-Qing Liu</a>,
-	                        <a href="http://biomed.nscc-gz.cn/sail/user:linsiying"> Si-Ying Lin</a>,
-	                        <a href="http://biomed.nscc-gz.cn/sail/user:songyd/"><b>Yidong Song</b></a>,
-	                        <a> Si-Yao Mai </a>,
-        <a href="http://biomed.nscc-gz.cn/sail/user:yueyang">Yuedong Yang</a>,
-	<a>  Kai Chen </a>,
-	<a>   Zhuo Wu </a>,
-	<a href="https://www.gzsys.org.cn/node/14891">Huiying Zhao</a>,                      
-				<br>
-        <em>European Radiology</em>, 2022
-        <br>
-        <a href="https://link.springer.com/article/10.1007/s00330-022-09264-7?fromPaywallRec=true">Publish page</a>
-        <p></p>
-        <p>
-				Automatic segmentation of breast cancer, Machine learning, MRI-based radiomics.
-        </p>
-      </td>
-    </tr>
+<section class="bio-page" data-lang="zh" data-section="group" hidden>
+<h1>课题组</h1>
+<h2>研究方向</h2>
+<p>我们的研究聚焦人工智能、蛋白质科学与计算生物学的交叉。</p>
+<ul>
+  <li>蛋白质结构与功能预测</li>
+  <li>蛋白质设计</li>
+  <li>抗体药物设计与优化</li>
+  <li>科学智能体（AI Agent）</li>
+  <li>AI 合成生物学</li>
+</ul>
+<h2>主要联系人</h2>
+<p><strong>宋益东，博士</strong><br>
+南开大学统计与数据科学学院<br>
+<a href="mailto:songyd@nankai.edu.cn">songyd@nankai.edu.cn</a></p>
+<h2>课题组成员</h2>
+<p>课题组成员信息将在确认后更新。</p>
+<p>有关科研合作及学生咨询，请参阅 <a data-page="join" href="#join">招生与合作</a>。</p>
+</section>
 
-		  
-       </tbody></table>
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-              <tr>
-              <td style="padding:20px;width:100%;vertical-align:middle">
-                <h2>Awards Received</h2>
-		
-		<p> 2025.09 Awarded the <b>National Scholarship</b> </p>
-		<p> 2024.10 <b>The 2024 Young Talent Support Program by the China Association for Science and Technology</b> </p>
-		<p> 2024.09 <b>Principal's Scholarship</b> at Sun Yat-sen University</p>
-		<p> 2023.09 <b>Shenzhen Stock Exchange Scholarship</b></p>
-		<p> 2023.08 <b>First class scholarship</b> at Sun Yat-sen University</p>
-		<p> 2021.08 <b>First class scholarship</b> at Sun Yat-sen University</p>
-		<p> 2019.09 <b>National Second Prize</b> in China Undergraduate Mathematical Contest in Modeling</p>
-		<p> 2019.08 <b>Provincial First Prize</b> in China Undergraduate Mathematical Contest in Modeling</p>
-		      
-		
-                  
-              </td>
-            </tr>
-          </tbody></table>
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+<section class="bio-page" data-lang="zh" data-section="join" hidden>
+<h1>招生与合作</h1>
+<p>欢迎对人工智能与生命科学交叉研究感兴趣的同学联系交流，了解科研训练及潜在合作机会。</p>
+<h2>研究方向</h2>
+<ul>
+  <li>蛋白质结构与功能预测</li>
+  <li>蛋白质设计</li>
+  <li>抗体药物设计与优化</li>
+  <li>科学智能体（AI Agent）</li>
+  <li>AI 合成生物学</li>
+</ul>
+<h2>欢迎联系</h2>
+<p>欢迎数学、统计学、计算机、人工智能、生物信息学、生命科学等相关专业背景的同学。来信可附个人简历、科研或项目经历、感兴趣的研究方向。</p>
+<p>研究生招生资格、名额及培养要求以南开大学及学院当年官方政策为准。</p>
+<p><strong>邮箱：</strong> <a href="mailto:songyd@nankai.edu.cn">songyd@nankai.edu.cn</a><br>
+<strong>办公地点：</strong> 南开大学范孙楼 131 室</p>
+</section>
 
-	</tbody></table>
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-              <tr>
-              <td style="padding:20px;width:100%;vertical-align:middle">
-                <h2>Collaboration</h2>
-		<p> Looking forward to collaborating with relevant experts！</p>
-		<p> Please contact me using this email: mantrueemail@qq.com </p>
-		      
-		
-                  
-              </td>
-            </tr>
-          </tbody></table>
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+<section class="bio-page" data-lang="zh" data-section="news" hidden>
+<h1>学术动态</h1>
+<ul>
+  <li><strong>2026</strong> — 南开大学教师主页更新：新增 KDD 2026、PLOS Biology、Nature Communications 等研究成果。</li>
+  <li><strong>2025.12</strong> — <em>Nature Communications</em>：结构驱动的表位特异性抗体从头设计。</li>
+  <li><strong>2025.09</strong> — <em>Cell Discovery</em>：面向治疗性单域抗体的生成与排序框架；获国家奖学金。</li>
+  <li><strong>2025.08</strong> — AIntibody 全球抗体发现与设计大赛 Top Finalists。</li>
+  <li><strong>2024</strong> — <em>Nature Communications</em>：基于 ESMFold 预测结构的酶功能预测研究；入选中国科协青年人才托举工程博士生专项及腾讯犀牛鸟精英人才计划。</li>
+</ul>
+<h2>荣誉奖励与学术服务</h2>
+<ul>
+  <li>2025 · 国家奖学金；AIntibody 全球抗体发现与设计大赛 Top Finalists</li>
+  <li>2024 · 中国科协青年人才托举工程博士生专项；腾讯犀牛鸟精英人才计划；深圳市第四届优秀科技学术论文；中山大学校长奖学金</li>
+  <li>2023 · 《合成生物学》封面文章</li>
+  <li>2019 · 全国大学生数学建模竞赛国家二等奖</li>
+</ul>
+<p>学术服务包括 <em>Nature Biotechnology</em>、<em>Communications Biology</em>、KDD 2026、ICML 2026 审稿，以及 BIBM 2025/2026 程序委员会和 CCF 生物信息学专委通讯委员。</p>
+</section>
+
+</main>
+
+<footer class="bio-footer">
+<span>© 2026 Yidong Song</span>
+<span><a data-footer="univ" href="https://www.nankai.edu.cn/">Nankai University</a> · <a data-footer="top" href="#home">Back to top</a></span>
+</footer>
+</div>
+
+<script>
+(() => {
+  const labels = {
+    en: { home: 'Home', publications: 'Publications', group: 'Group', join: 'Join Us', news: 'News' },
+    zh: { home: '首页', publications: '科研成果', group: '课题组', join: '招生与合作', news: '学术动态' }
+  };
+  const names = { en: 'Yidong Song', zh: '宋益东' };
+  const titles = { en: 'Yidong Song – Nankai University', zh: '宋益东 – 南开大学' };
+  const tags = { en: 'AI for Science · Bioinformatics', zh: '科学智能 · 生物信息学' };
+  const descs = {
+    en: 'AI for Science, protein design, antibody design and bioinformatics at the School of Statistics and Data Science, Nankai University.',
+    zh: '南开大学统计与数据科学学院宋益东，研究科学智能、蛋白质设计、抗体设计与生物信息学。'
+  };
+  let lang = 'en';
+  try { if (localStorage.getItem('yidong-site-language') === 'zh') lang = 'zh'; } catch (e) {}
+  const paramLang = new URLSearchParams(location.search).get('lang');
+  if (paramLang === 'zh' || paramLang === 'en') {
+    lang = paramLang;
+    try { localStorage.setItem('yidong-site-language', lang); } catch (err) {}
+  }
+
+  function route() {
+    let key = location.hash.slice(1);
+    if (key === 'chinese') { lang = 'zh'; key = 'home'; }
+    if (location.hash === '#chinese') history.replaceState(null, '', '#home');
+    if (!Object.hasOwn(labels.en, key)) key = 'home';
+
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+    document.querySelectorAll('[data-section]').forEach(el => {
+      el.hidden = el.dataset.section !== key || el.dataset.lang !== lang;
+    });
+    document.querySelectorAll('.bio-nav [data-page]').forEach(el => {
+      el.textContent = labels[lang][el.dataset.page];
+      if (el.dataset.page === key) el.setAttribute('aria-current', 'page');
+      else el.removeAttribute('aria-current');
+    });
+    document.querySelectorAll('[data-switch]').forEach(el => {
+      el.setAttribute('aria-pressed', String(el.dataset.switch === lang));
+    });
+    document.querySelector('.bio-brand').textContent = names[lang];
+    document.querySelector('.bio-tag').textContent = tags[lang];
+    document.querySelector('.bio-skip').textContent = lang === 'en' ? 'Skip to content' : '跳至正文';
+    document.querySelector('.bio-nav').setAttribute('aria-label', lang === 'en' ? 'Main navigation' : '主导航');
+    document.querySelector('.bio-language').setAttribute('aria-label', lang === 'en' ? 'Website language' : '网站语言');
+    const metaDesc = document.querySelector('meta[name="description"]');
+    if (metaDesc) metaDesc.setAttribute('content', descs[lang]);
+    const fUniv = document.querySelector('[data-footer="univ"]');
+    const fTop = document.querySelector('[data-footer="top"]');
+    if (fUniv) fUniv.textContent = lang === 'en' ? 'Nankai University' : '南开大学';
+    if (fTop) fTop.textContent = lang === 'en' ? 'Back to top' : '返回顶部';
+    document.title = key === 'home' ? titles[lang] : labels[lang][key] + ' – ' + titles[lang];
+  }
+
+  document.querySelectorAll('[data-switch]').forEach(el => {
+    el.addEventListener('click', () => {
+      lang = el.dataset.switch;
+      try { localStorage.setItem('yidong-site-language', lang); } catch (err) {}
+      if (location.hash === '#chinese') history.replaceState(null, '', '#home');
+      route();
+    });
+  });
+  window.addEventListener('hashchange', () => { route(); window.scrollTo(0, 0); });
+  route();
+})();
+</script>
+</body>
+</html>
